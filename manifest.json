@@ -10,7 +10,8 @@
   },
   "permissions": {
     "system": [
-      "web"
+      "web",
+      "secrets"
     ],
     "network": {
       "hosts": [
