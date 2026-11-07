@@ -24,7 +24,6 @@
     "vitest": "^3.2.7"
   },
   "navideCloudAgent": {
-    "tools": true,
     "view": "main"
   }
 }
