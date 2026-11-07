@@ -16,11 +16,10 @@
     ]
   },
   "webhook": {
-    "urlPattern": "^https://api2\\.cursor\\.sh/automations/webhook/[A-Za-z0-9_-]+$",
+    "urlPattern": "^https://api2\\.cursor\\.sh/",
     "hosts": [
       "api2.cursor.sh"
     ],
-    "keyPattern": "^crsr_[A-Za-z0-9_-]{8,}$",
     "body": {
       "textField": "text",
       "requestIdField": "navide_request_id",

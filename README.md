@@ -38,6 +38,10 @@ is 6 messages per minute and one message per call.
 
 ## Known limitations
 
+- Grok Bot runs on cursor.com, so the view opens `cursor.com/dashboard/bot`. The webhook host `api2.cursor.sh` is
+  **unverified**: the official docs show the routine URL only in its "POST to" field and name no host or key format.
+  If your routine's URL uses another host, the view refuses it and nothing is sent; the adapter must be updated.
+
 - The view is a plugin view, not a CLI pane: it cannot be split or dragged into the pane grid, and `cli_send` cannot target it.
 - Tools need the view to be open (`view-not-open` otherwise); Navide never opens it behind your back.
 - Reply completion is inferred (busy indicator gone + text stable for `quietMs`); very long pauses can end a reply early.
