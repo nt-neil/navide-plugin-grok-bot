@@ -1,6 +1,7 @@
 {
   "$schema": "./node_modules/@nt-neil/navide-cloud-agent-kit/schema/adapter.schema.json",
   "version": 1,
+  "kind": "webhook",
   "site": {
     "name": "Grok Bot",
     "home": "https://cursor.com/dashboard/bot",
@@ -12,24 +13,26 @@
   "signedOut": {
     "urlPatterns": [
       "^https://authenticator\\.cursor\\.sh/"
-    ],
-    "selectors": []
-  },
-  "composer": {
-    "selector": [
-      "textarea"
-    ],
-    "kind": "textarea"
-  },
-  "submit": {
-    "key": "Enter"
-  },
-  "busy": {
-    "selectors": [
-      "[aria-busy=\"true\"]"
     ]
   },
+  "webhook": {
+    "urlPattern": "^https://api2\\.cursor\\.sh/automations/webhook/[A-Za-z0-9_-]+$",
+    "hosts": [
+      "api2.cursor.sh"
+    ],
+    "keyPattern": "^crsr_[A-Za-z0-9_-]{8,}$",
+    "body": {
+      "textField": "text",
+      "requestIdField": "navide_request_id",
+      "callbackField": "callback"
+    }
+  },
   "reply": {
-    "selector": "[data-role=\"assistant\"]"
+    "mode": "deliver"
+  },
+  "limits": {
+    "perMinute": 6,
+    "perHour": 200,
+    "maxChars": 8000
   }
 }
