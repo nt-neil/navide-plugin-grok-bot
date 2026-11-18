@@ -13,12 +13,12 @@
     "probe:ping": "node node_modules/@nt-neil/navide-cloud-agent-kit/devtools/run-probe.mjs --adapter adapter/site.json --ping"
   },
   "dependencies": {
-    "@navide/plugin-sdk": "file:/Users/neillu/Desktop/navide-sdk-snapshots/0239-5536fa09e/packages/plugin-sdk",
-    "@nt-neil/navide-cloud-agent-kit": "file:/Users/neillu/Desktop/navide-cloud-agent-kit",
+    "@navide/plugin-sdk": "file:vendor/navide-plugin-sdk-1.0.0.tgz",
+    "@nt-neil/navide-cloud-agent-kit": "file:vendor/nt-neil-navide-cloud-agent-kit-0.1.1.tgz",
     "vue": "^3.5.13"
   },
   "devDependencies": {
-    "@navide/plugin-contracts": "file:/Users/neillu/Desktop/navide-sdk-snapshots/0239-5536fa09e/packages/plugin-contracts",
+    "@navide/plugin-contracts": "file:vendor/navide-plugin-contracts-1.0.0.tgz",
     "typescript": "^5.9.0",
     "vite": "^6.4.4",
     "vitest": "^3.2.7"

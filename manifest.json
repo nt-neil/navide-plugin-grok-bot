@@ -21,7 +21,7 @@
     }
   },
   "marketplace": {
-    "description": "Unofficial Grok Bot client for Navide: you use the site with your own account in a Navide view; agent tools send at most 6 messages a minute.",
+    "description": "Unofficial Grok Bot client for Navide: shows the site with your own account and lets agents start your routines through their official webhook, at most 6 runs a minute. The webhook key is stored encrypted on this computer.",
     "license": "MIT"
   },
   "contributes": {
