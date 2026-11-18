@@ -1,5 +1,6 @@
 {
   "name": "nt-neil-grok-bot-navide-plugin",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -14,7 +15,7 @@
   },
   "dependencies": {
     "@navide/plugin-sdk": "file:vendor/navide-plugin-sdk-1.0.0.tgz",
-    "@nt-neil/navide-cloud-agent-kit": "file:vendor/nt-neil-navide-cloud-agent-kit-0.1.1.tgz",
+    "@nt-neil/navide-cloud-agent-kit": "file:vendor/nt-neil-navide-cloud-agent-kit-1.0.0.tgz",
     "vue": "^3.5.13"
   },
   "devDependencies": {
