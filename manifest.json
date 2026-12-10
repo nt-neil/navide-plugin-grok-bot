@@ -31,6 +31,7 @@
         "kind": "custom",
         "location": "left",
         "title": "Grok Bot",
+        "icon": "assets/icon.png",
         "entry": "frontend/main/index.html"
       }
     ],
@@ -41,13 +42,6 @@
         "run": {
           "view": "main"
         }
-      }
-    ],
-    "statusBar": [
-      {
-        "command": "nt-neil.grok-bot.open",
-        "text": "Grok Bot",
-        "tooltip": "Grok Bot: open the view"
       }
     ],
     "agentTools": [
