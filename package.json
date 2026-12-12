@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@navide/plugin-sdk": "file:vendor/navide-plugin-sdk-1.0.0.tgz",
-    "@nt-neil/navide-cloud-agent-kit": "file:vendor/nt-neil-navide-cloud-agent-kit-1.0.0.tgz",
+    "@nt-neil/navide-cloud-agent-kit": "file:vendor/nt-neil-navide-cloud-agent-kit-1.1.0.tgz",
     "vue": "^3.5.13"
   },
   "devDependencies": {

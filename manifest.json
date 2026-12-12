@@ -11,6 +11,7 @@
   "permissions": {
     "system": [
       "web",
+      "ui",
       "secrets"
     ],
     "network": {
@@ -33,6 +34,13 @@
         "title": "Grok Bot",
         "icon": "assets/icon.png",
         "entry": "frontend/main/index.html"
+      },
+      {
+        "id": "window",
+        "kind": "custom",
+        "location": "window",
+        "title": "Grok Bot",
+        "entry": "frontend/window/index.html"
       }
     ],
     "commands": [

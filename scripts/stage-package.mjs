@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Assemble dist/package: the built view (vite), the static entry, the view icon, the
+// Assemble dist/package: the built view (vite), the two static entries (sidebar card and window), the view icon, the
 // manifest and the README. Writes artifact-files.json (the exact package contents) and, last,
 // .navide-build-complete, which tells a Developer Mode folder load the build is whole.
 import { cpSync, mkdirSync, readdirSync, statSync, writeFileSync } from 'node:fs'
@@ -10,9 +10,12 @@ const projectRoot = fileURLToPath(new URL('../', import.meta.url))
 const packageRoot = join(projectRoot, 'dist', 'package')
 
 mkdirSync(join(packageRoot, 'frontend', 'main'), { recursive: true })
+mkdirSync(join(packageRoot, 'frontend', 'window'), { recursive: true })
 cpSync(join(projectRoot, 'manifest.json'), join(packageRoot, 'manifest.json'))
 cpSync(join(projectRoot, 'README.md'), join(packageRoot, 'README.md'))
 cpSync(join(projectRoot, 'frontend', 'main', 'index.html'), join(packageRoot, 'frontend', 'main', 'index.html'))
+// The window view loads the same main.js and style.css; data-role="window" picks its layout.
+cpSync(join(projectRoot, 'frontend', 'window', 'index.html'), join(packageRoot, 'frontend', 'window', 'index.html'))
 cpSync(join(projectRoot, 'assets'), join(packageRoot, 'assets'), { recursive: true })
 
 function walk(dir) {

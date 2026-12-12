@@ -7,10 +7,12 @@ Built on `@nt-neil/navide-cloud-agent-kit`.
 
 ## What it does
 
-- Adds a **Grok Bot** tab to the row of tabs at the top of Navide's left sidebar. Click the tab, then **Open**:
-  the site loads only after that. You sign in yourself, inside the view, with your own account; the plugin never sees, stores or types your credentials.
+- Adds a **Grok Bot** tab to the row of tabs at the top of Navide's left sidebar. Click the tab, then
+  **Open window**: the site opens in its own Navide window, and loads only after that click. **Switch to window**
+  brings the window back; **Close** closes the site. Closing the window closes the site too.
+  You sign in yourself, in that window, with your own account; the plugin never sees, stores or types your credentials.
   The sign-in is kept on this computer in this plugin's own Navide browser partition and is removed with the plugin.
-- You paste the routine's webhook URL and key (from the routine's "POST to" field) into the view. Optionally you
+- You paste the routine's webhook URL and key (from the routine's "POST to" field) into the tab. Optionally you
   also save a callback URL that the routine should POST its answer to.
 - Agent tools (offered to agents only after you allow them in Navide):
   - `grokbot_send {text}`: starts a run with the text and a `request_id`; does not wait.
